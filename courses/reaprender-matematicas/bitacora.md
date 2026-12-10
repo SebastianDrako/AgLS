@@ -44,6 +44,7 @@ No es contenido del curso: el LMS no muestra este archivo.
 | 2026-12-10 | En el primer módulo de naturales las sumas **no pasan de 9**: todo cabe en una sola «rueda»; el 10 se reserva para el módulo de bases. |
 | 2026-12-10 | La **resta** no se enseña con «pedir prestado»: se presenta con los enteros, como suma de negativos. |
 | 2026-12-10 | Cada operación se muestra en **cuatro lentes**, en este orden: **notación polaca → Peano → von Neumann (conjuntos) → cálculo lambda**. |
+| 2026-12-10 | Se enseñan **todos los axiomas de ZFC**, cada uno traducido, contando su historia: por qué y de dónde salieron (paradoja de Russell). |
 | 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
 
 ## Ideas del tutor por módulo
@@ -146,6 +147,14 @@ notación polaca, luego conjuntos, luego cálculo lambda (reducción beta).
   unión, intersección, disjuntos, cardinal y correspondencia uno a uno. Fuera:
   axiomas ZFC (solo mención), infinitos. Paradoja de Russell solo como historia.
   Bonus: prepara los conjuntos difusos (pertenencia 0/1 → entre 0 y 1).
+
+- Precisión histórica del agente para la narrativa: los naturales existían mucho
+  antes que los conjuntos; lo que vino después fue el intento de **fundamentarlos**.
+  Dedekind (1888) y Peano (1889) los axiomatizan; Frege intenta construir la
+  aritmética desde la lógica y los conjuntos; en 1902 Russell le escribe una carta
+  con la paradoja; Zermelo propone axiomas (1908), Fraenkel y Skolem los completan
+  (1922); von Neumann construye los naturales como conjuntos (1923). Verificar
+  fechas antes de publicar.
 
 ## Ideas para otros cursos
 
