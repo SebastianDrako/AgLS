@@ -106,6 +106,20 @@ No es contenido del curso: el LMS no muestra este archivo.
   1000 − 100 + 40 − 6 = 934.
 - En **Lean**, `Nat` se define como Peano (cero y sucesor) y la suma es recursiva.
 
+## Ejemplo de referencia: 50 + 20 en tres lentes
+
+Pedido por el tutor para fijar cómo se verá cada operación en el curso:
+notación polaca, luego conjuntos, luego cálculo lambda (reducción beta).
+
+- **Polaca:** `+ 50 20` (árbol: raíz `+`, hojas `50` y `20`).
+- **Conjuntos:** A con 50 elementos, B con 20, A ∩ B = ∅ → |A ∪ B| = 70.
+- **Lambda (numerales de Church):** n = λf.λx. fⁿ x; SUMA = λm.λn.λf.λx. m f (n f x).
+  SUMA 50 20 →β λf.λx. 50 f (20 f x) →β λf.λx. f⁵⁰ (f²⁰ x) = λf.λx. f⁷⁰ x = 70.
+- Observación del agente: en conjuntos y en lambda los números son «unarios»
+  (70 elementos, 70 aplicaciones de f). Con números grandes explotan: esto
+  motiva las **bases** (50 + 20 = 5 decenas + 2 decenas = 7 decenas, que es 5 + 2
+  con unidad «decena»; conecta con la idea de unidades del tutor).
+
 ## Preguntas abiertas
 
 - Las bases van antes del árbol, pero el repaso inicial ya presenta el árbol.
