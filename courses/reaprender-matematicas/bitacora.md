@@ -43,7 +43,7 @@ No es contenido del curso: el LMS no muestra este archivo.
 | 2026-12-10 | El **cálculo lambda** se introduce junto con los axiomas de Peano. |
 | 2026-12-10 | En el primer módulo de naturales las sumas **no pasan de 9**: todo cabe en una sola «rueda»; el 10 se reserva para el módulo de bases. |
 | 2026-12-10 | La **resta** no se enseña con «pedir prestado»: se presenta con los enteros, como suma de negativos. |
-| 2026-12-10 | Cada operación se muestra en tres lentes, en este orden: **notación polaca → Peano → cálculo lambda**. Los conjuntos se usan para introducir el número y la unidad (animalitos), no como lente fija (pendiente de confirmar). |
+| 2026-12-10 | Cada operación se muestra en **cuatro lentes**, en este orden: **notación polaca → Peano → von Neumann (conjuntos) → cálculo lambda**. |
 | 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
 
 ## Ideas del tutor por módulo
@@ -120,6 +120,12 @@ notación polaca, luego conjuntos, luego cálculo lambda (reducción beta).
   50 + 20 = S(50 + 19) = … = S²⁰(50 + 0) = S²⁰(S⁵⁰(0)) = S⁷⁰(0) = 70 (20 pasos).
   Un numeral de Church aplicado a S y 0 da el número de Peano: 50 S 0 →β S⁵⁰(0).
   Peano y lambda son la misma idea; Lean escribe `Nat.succ` en lugar de S.
+- **Von Neumann:** 0 = ∅ y S(n) = n ∪ {n}, así que cada número es el conjunto de
+  los anteriores: 50 = {0, …, 49}. 50 + 20 = aplicar S veinte veces a 50 =
+  {0, …, 49} ∪ {50} ∪ … ∪ {69} = {0, …, 69} = 70. **Cuidado:** 50 ∪ 20 = 50
+  (20 ⊂ 50); la suma no es unir los dos números, es aplicar el sucesor.
+  La intuición original del tutor («1 + 1 es el conjunto que contiene a 1 unido
+  con…») está muy cerca de la verdad: 1 + 1 = S(1) = 1 ∪ {1} = {0, 1} = 2.
 - Observación del agente: en conjuntos y en lambda los números son «unarios»
   (70 elementos, 70 aplicaciones de f). Con números grandes explotan: esto
   motiva las **bases** (50 + 20 = 5 decenas + 2 decenas = 7 decenas, que es 5 + 2
