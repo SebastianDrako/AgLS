@@ -115,6 +115,10 @@ notación polaca, luego conjuntos, luego cálculo lambda (reducción beta).
 - **Conjuntos:** A con 50 elementos, B con 20, A ∩ B = ∅ → |A ∪ B| = 70.
 - **Lambda (numerales de Church):** n = λf.λx. fⁿ x; SUMA = λm.λn.λf.λx. m f (n f x).
   SUMA 50 20 →β λf.λx. 50 f (20 f x) →β λf.λx. f⁵⁰ (f²⁰ x) = λf.λx. f⁷⁰ x = 70.
+- **Peano:** 50 = S⁵⁰(0), 20 = S²⁰(0). Con a + 0 = a y a + S(b) = S(a + b):
+  50 + 20 = S(50 + 19) = … = S²⁰(50 + 0) = S²⁰(S⁵⁰(0)) = S⁷⁰(0) = 70 (20 pasos).
+  Un numeral de Church aplicado a S y 0 da el número de Peano: 50 S 0 →β S⁵⁰(0).
+  Peano y lambda son la misma idea; Lean escribe `Nat.succ` en lugar de S.
 - Observación del agente: en conjuntos y en lambda los números son «unarios»
   (70 elementos, 70 aplicaciones de f). Con números grandes explotan: esto
   motiva las **bases** (50 + 20 = 5 decenas + 2 decenas = 7 decenas, que es 5 + 2
