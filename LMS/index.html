@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgLS · Cursos abiertos co-creados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="topbar">
+    <a class="brand" href="#/">AgLS</a>
+    <span class="tagline">cursos abiertos, co-creados entre tutores y agentes</span>
+    <div class="topbar-actions">
+      <button id="btn-contrast" class="ghost" type="button" title="Cambiar tema claro/oscuro">◐ Tema</button>
+      <button id="btn-text" class="ghost" type="button" title="Agrandar el texto">A+</button>
+    </div>
+  </header>
+  <div class="layout">
+    <nav id="sidebar" class="sidebar" aria-label="Módulos del curso"></nav>
+    <main id="main" class="content" tabindex="-1"></main>
+  </div>
+
+  <!-- EMBEDDED -->
+  <script src="vendor/marked.umd.js"></script>
+  <script src="vendor/katex.min.js"></script>
+  <script src="app.js"></script>
+  <!-- WIDGETS -->
+</body>
+</html>

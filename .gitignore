@@ -1,0 +1,6 @@
+# Generados por: python3 tools/agls.py build
+LMS/data/
+dist/
+__pycache__/
+*.pyc
+.DS_Store

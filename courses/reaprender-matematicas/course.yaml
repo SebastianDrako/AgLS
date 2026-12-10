@@ -1,0 +1,83 @@
+title: Reaprender las matemáticas
+description: >
+  Un recorrido de 1 a 3 días para volver a mirar las matemáticas desde un lugar
+  más orgánico y menos mecánico: de los números y sus operaciones al lenguaje
+  matemático, y de ahí a los conjuntos difusos y sus aplicaciones. Cada símbolo
+  se trabaja como una **traducción** a lenguaje natural.
+authors:
+  - Sebastián Guerrero Casadiegos
+language: es
+level: adultos, sin requisitos previos
+duration: 1 a 3 días
+certificate: true
+tags: [matemáticas, lógica difusa, fundamentos]
+
+# status: planeado (aún sin escribir) → borrador (escrito, falta revisión del
+# tutor) → publicado (revisado y aprobado por el tutor).
+modules:
+  - id: bienvenida
+    title: "Bienvenida: las matemáticas como un idioma"
+    status: borrador
+
+  # Parte 1. Los números: unos nacen de la lógica, otros de la necesidad
+  - id: conjuntos
+    title: Conjuntos, la idea de agrupar
+    status: planeado
+    summary: Qué es un conjunto, pertenecer o no pertenecer, y los primeros símbolos.
+  - id: naturales
+    title: Los naturales, ¿empiezan en 0 o en 1?
+    status: planeado
+    summary: Contar, el sucesor, y una polémica que sigue viva.
+  - id: operaciones-en-los-naturales
+    title: Sumar, restar, multiplicar y dividir
+    status: planeado
+    summary: Qué operaciones siempre dan resultado en los naturales y cuáles no. El neutro.
+  - id: multiplicacion-egipcia
+    title: La multiplicación egipcia
+    status: borrador
+  - id: enteros
+    title: Los enteros, cuando restar ya no falla
+    status: planeado
+    summary: Los negativos nacen de una necesidad. Opuestos y neutro aditivo.
+  - id: racionales
+    title: Los racionales, cuando dividir ya no falla
+    status: planeado
+    summary: Fracciones, el inverso y el neutro multiplicativo. Por qué no se divide entre cero.
+  - id: reales
+    title: Los reales, los huecos de la recta
+    status: planeado
+    summary: Raíz de 2, los irracionales y la recta sin agujeros.
+  - id: imaginarios
+    title: Los imaginarios, una necesidad que se volvió natural
+    status: planeado
+    summary: La raíz de -1, de dónde sale y por qué hoy es indispensable.
+
+  # Parte 2. El lenguaje matemático
+  - id: leer-simbolos
+    title: Leer los símbolos como frases
+    status: planeado
+    summary: Cuantificadores, pertenencia, implicación. Cada símbolo con su traducción.
+  - id: limite-e-integral
+    title: Del límite a la integral
+    status: planeado
+    summary: Acercarse sin llegar. La integral como suma de infinitos pedacitos.
+  - id: leer-demostraciones
+    title: Leer una demostración y convencerse
+    status: planeado
+    summary: Entender una demostración traduciéndola, no memorizándola.
+
+  # Parte 3. Lo difuso
+  - id: conjuntos-difusos
+    title: Conjuntos difusos, pertenecer un poco
+    status: planeado
+    summary: La función de pertenencia entre 0 y 1.
+  - id: operadores-difusos
+    title: Operadores difusos y aplicaciones
+    status: planeado
+    summary: Y, o, no en versión difusa. Ejemplos de uso real.
+
+  # Parte 4. Vocabulario de IA
+  - id: ia-en-palabras-clave
+    title: La IA en palabras clave
+    status: planeado
+    summary: Modelo, entrenamiento, dato, inferencia... el juego de lenguaje de la IA.

@@ -1,0 +1,22 @@
+title: Galería de bloques
+description: >
+  Curso de muestra con **todos los tipos de bloque** que admite AgLS: texto con
+  fórmulas, traducciones, narraciones, audio, imágenes, actividades
+  interactivas y preguntas. Sirve de referencia para quien crea cursos.
+authors:
+  - Equipo AgLS
+language: es
+level: referencia
+duration: 15 min
+certificate: true
+tags: [ejemplo, documentación]
+modules:
+  - id: texto-y-formulas
+    title: Texto, fórmulas y traducciones
+    status: publicado
+  - id: escuchar-y-ver
+    title: Escuchar y ver
+    status: publicado
+  - id: interactuar
+    title: Interactuar
+    status: publicado
