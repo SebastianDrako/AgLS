@@ -1,0 +1,124 @@
+# Bitácora de diseño: Reaprender las matemáticas
+
+Registro de las conversaciones entre el tutor (Sebastián Guerrero Casadiegos) y
+el agente para diseñar el curso. Lo más reciente va al final de cada sección.
+No es contenido del curso: el LMS no muestra este archivo.
+
+## Propósito
+
+- Formar al equipo de investigación para trabajar con **matemática difusa**, y
+  de paso reforzar las bases desde un enfoque **orgánico, no mecánico**.
+- El curso también es para el tutor: quiere tomarlo y que el agente lo corrija
+  cuando algo no cuadre.
+- Público: adultos. Duración objetivo del curso completo: 1 a 3 días.
+- Horizonte: matemáticas orientadas a la **computación**: construir y validar
+  estructuras lógicas, escribir funciones lambda, entender código a fondo,
+  formalizar en ciencia de datos y ciencias de la computación, y más adelante
+  verificar con **Lean**.
+
+## Principios del método
+
+1. **Traducciones, no definiciones.** Cada símbolo se traduce a lenguaje natural.
+2. **Natural frente a necesidad.** Distinguir lo que nace de la lógica natural de
+   lo que emerge de una necesidad (por ejemplo, los negativos para que restar
+   siempre tenga resultado).
+3. **Tres lentes para cada operación:** la mecánica (1 + 1 = 2), la de conjuntos
+   (unión de grupos sin elementos en común) y la computacional (cálculo lambda,
+   reducción beta).
+4. **Varios caminos:** leer, escuchar, ver y manipular (diversidad de formas de
+   pensar).
+5. **Unidades:** 3 zorros + 3 gatos no son 6 zorros ni 6 gatos, pero sí 6
+   animales. Un número sin unidad es un concepto abstracto.
+6. **Discreto y continuo:** las reducciones paso a paso como puerta a lo discreto.
+7. **Menos mecánico, más preciso:** sumar por descomposición y reagrupando a la
+   vista; restar sumando negativos; apoyarse en los «amigos del 10».
+
+## Decisiones tomadas
+
+| Fecha | Decisión |
+|---|---|
+| 2026-12-10 | Los naturales **empiezan en 0** (coherente con Peano, Lean y cálculo lambda). |
+| 2026-12-10 | Las **bases** van antes del **árbol de operaciones** (pendiente de confirmar: ver Preguntas abiertas). |
+| 2026-12-10 | El curso abre con un **módulo de repaso** que presenta el árbol de operaciones y la notación polaca solo para **entenderlas**, no para resolver. |
+| 2026-12-10 | El **cálculo lambda** se introduce junto con los axiomas de Peano. |
+| 2026-12-10 | En el primer módulo de naturales las sumas **no pasan de 9**: todo cabe en una sola «rueda»; el 10 se reserva para el módulo de bases. |
+| 2026-12-10 | La **resta** no se enseña con «pedir prestado»: se presenta con los enteros, como suma de negativos. |
+| 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
+
+## Ideas del tutor por módulo
+
+### Naturales: contar con animalitos
+- Escena: 10 gallinas, 3 zorros, 2 gatos. ¿Qué son el 10, el 3 y el 2?
+- Teoría de conjuntos: el número como signo de una cantidad.
+- Un conjunto de 3 vacas «es igual» a otro de 3 vacas: similitud.
+- Lo primero que se aprende es la **unidad**.
+- Sumar 6 + 4 y preguntar qué unidades tiene: la ausencia de unidad lleva a Peano.
+- «Natural» porque es el uso cotidiano más frecuente: contar granos, vacas, pasos.
+
+### Naturales: Peano
+- Cómo se construyen los números cuando no tienen unidad.
+- Cada tipo de número tiene sus reglas; un tipo parte de entender al anterior.
+- Si trabajo en los naturales, no puedo «enchufar» una fracción: no vive ahí.
+
+### Bases y sistemas de numeración
+- Muchos símbolos pueden representar el mismo concepto abstracto (Platón,
+  Wittgenstein).
+- Imagen del tutor: el piñón que, al dar una vuelta completa, hace avanzar al
+  otro un paso (mecanismo de Ginebra / cruz de Malta). También: cuentakilómetros.
+- Cualquier sistema se define con la misma lógica de Peano; que vaya de 0 a 9 es
+  un constructo.
+- Memorizar los **amigos del 10** (1+9, 2+8...) para simplificar cálculos,
+  también con una versión modificada de la multiplicación «árabe».
+
+### Árbol de operaciones y notación
+- Desglosar fórmulas como árbol de operaciones.
+- Notación polaca (y polaca inversa) como puente al cálculo lambda.
+
+### Propiedades
+- Conmutativa y demás, con su demostración.
+- Entrenar a la vez las tres lentes.
+
+### Sumar números grandes
+- Descomponer: 1572 = 1000 + 500 + 70 + 2; sumar posición por posición.
+
+## Correcciones y precisiones del agente
+
+- Tras los naturales vienen los **enteros**; las fracciones son los **racionales**.
+- La «forma de escribir funciones» es el **cálculo lambda**; los números como
+  funciones son los **numerales de Church**.
+- **Cuidado:** {1} ∪ {1} = {1} (un elemento). La unión solo funciona como suma
+  con conjuntos **sin elementos en común** (cardinal de la unión disjunta). Es el
+  mismo punto de las unidades.
+- La suma de Peano es recursiva (a + 0 = a; a + S(b) = S(a + b)): ya es un
+  algoritmo, y en cálculo lambda se escribe casi igual.
+- Demostrar la conmutatividad desde Peano requiere **inducción** y lemas previos.
+- La notación que se parece al cálculo lambda es la **polaca (prefija)**: `+ 3 4`
+  ≈ `SUMA 3 4`. La inversa (`3 4 +`) se parece a las máquinas de pila.
+  Recomendación: mostrar normal, árbol y polaca **lado a lado**, sin abandonar la
+  notación habitual.
+- El sistema decimal posicional es **indoarábigo**: nació en la India y lo
+  difundieron matemáticos árabes y persas (al-Juarismi → «algoritmo»). Base 10
+  por los dedos es la explicación más aceptada. Otras bases: maya (20),
+  babilónica (60, aún en horas y grados).
+- Sumar por descomposición **no elimina el llevar: lo hace visible** como
+  reagrupación (500 + 600 = 1100 = 1000 + 100).
+- Restar con negativos por posición evita «pedir prestado»: 1572 − 638 →
+  1000 − 100 + 40 − 6 = 934.
+- En **Lean**, `Nat` se define como Peano (cero y sucesor) y la suma es recursiva.
+
+## Preguntas abiertas
+
+- Las bases van antes del árbol, pero el repaso inicial ya presenta el árbol.
+  ¿El árbol se presenta ligero en el repaso y se profundiza después de bases?
+- ¿Qué tanto de programación sabe el equipo? Define la profundidad del cálculo
+  lambda.
+- ¿Dónde va la «versión modificada de la multiplicación árabe» que mencionó el
+  tutor? Falta que la explique.
+
+## Ideas para otros cursos
+
+- Verificación matemática con **Lean**, paso a paso.
+- Filosofía del lenguaje de **Wittgenstein** aplicada al procesamiento de
+  lenguaje natural.
+- **Estadística frecuentista** y la lógica de los sistemas de IA desde un
+  énfasis frecuentista.
