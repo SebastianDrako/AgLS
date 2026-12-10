@@ -45,6 +45,9 @@ No es contenido del curso: el LMS no muestra este archivo.
 | 2026-12-10 | La **resta** no se enseña con «pedir prestado»: se presenta con los enteros, como suma de negativos. |
 | 2026-12-10 | Cada operación se muestra en **cuatro lentes**, en este orden: **notación polaca → Peano → von Neumann (conjuntos) → cálculo lambda**. |
 | 2026-12-10 | Se enseñan **todos los axiomas de ZFC**, cada uno traducido, contando su historia: por qué y de dónde salieron (paradoja de Russell). |
+| 2026-12-10 | Nuevo módulo **Construye tu propio sistema de números**: elegir cero, sucesor, base y unidad. |
+| 2026-12-10 | Nuevo módulo **Multiplicar números grandes** por descomposición (la «multiplicación árabe modificada» del tutor). |
+| 2026-12-10 | Conjuntos partido en dos módulos: «el idioma» y «la grieta y las reglas». Temario actualizado en `course.yaml`. |
 | 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
 
 ## Ideas del tutor por módulo
@@ -75,6 +78,26 @@ No es contenido del curso: el LMS no muestra este archivo.
 ### Árbol de operaciones y notación
 - Desglosar fórmulas como árbol de operaciones.
 - Notación polaca (y polaca inversa) como puente al cálculo lambda.
+
+### Construye tu propio sistema
+- Idea del tutor: quien construye puede elegir la base y los axiomas; con los
+  axiomas existentes, puede elegir la unidad. ¿Qué pasa si no se parte del vacío?
+  ¿Cómo se relacionan y se cuentan unidades de cosas distintas?
+- Aportes del agente: Zermelo (1908) usó otro sucesor, S(n) = {n}: 1 = {∅},
+  2 = {{∅}}, 3 = {{{∅}}}. Dedekind demostró que **todo sistema que cumple Peano se
+  comporta igual** (son isomorfos): cambia la representación, no la aritmética.
+  En lambda, f y x quedan en blanco: 3 aplicado a «agregar una vaca» y «corral
+  vacío» da 3 vacas. Elegir f y x es elegir la unidad.
+
+### Multiplicar números grandes
+- Idea del tutor: con números grandes la egipcia se vuelve pesada; mejor
+  descomponer: 436 = 400 + 30 + 6 y 400 = 4 × 100, y componer.
+- Verificado: 5340 × 436 = (5000 + 300 + 40) × (400 + 30 + 6) = 2.328.240,
+  nueve productos de una cifra por una cifra más ceros (5000 × 400 = 20 × 100.000).
+- Se apoya en la **propiedad distributiva**; es pariente del método de la caja y
+  de la **celosía** (gelosia), que llegó a Europa por textos árabes.
+- La egipcia para 5340 × 436: 8 duplicaciones hasta 1.367.040 y 5 filas a sumar.
+  Funciona, pero los números crecen y los errores también.
 
 ### Propiedades
 - Conmutativa y demás, con su demostración.

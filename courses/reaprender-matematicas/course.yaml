@@ -15,30 +15,65 @@ tags: [matemáticas, lógica difusa, fundamentos]
 # status: planeado (aún sin escribir) → borrador (escrito, falta revisión del
 # tutor) → publicado (revisado y aprobado por el tutor).
 modules:
+  # Parte 0. Repaso
   - id: bienvenida
     title: "Bienvenida: las matemáticas como un idioma"
     status: borrador
+  - id: repaso-arbol-y-notacion
+    title: "Repaso: el árbol de las operaciones y la notación polaca"
+    status: planeado
+    summary: Leer una operación como un árbol y escribirla en notación polaca. Entender, no resolver.
 
-  # Parte 1. Los números: unos nacen de la lógica, otros de la necesidad
-  - id: conjuntos
-    title: Conjuntos, la idea de agrupar
+  # Parte 1. Los naturales
+  - id: contar-con-animalitos
+    title: Contar con animalitos
     status: planeado
-    summary: Qué es un conjunto, pertenecer o no pertenecer, y los primeros símbolos.
-  - id: naturales
-    title: Los naturales, ¿empiezan en 0 o en 1?
+    summary: Gallinas, zorros y gatos. Qué es un número, qué es una unidad y por qué se llaman naturales.
+  - id: conjuntos-el-idioma
+    title: "Conjuntos: el idioma"
     status: planeado
-    summary: Contar, el sucesor, y una polémica que sigue viva.
-  - id: operaciones-en-los-naturales
-    title: Sumar, restar, multiplicar y dividir
+    summary: Pertenencia, vacío, cajas dentro de cajas, unión, intersección, cardinal y emparejar uno a uno.
+  - id: la-grieta-y-las-reglas
+    title: "La grieta y las reglas: Russell y los axiomas"
     status: planeado
-    summary: Qué operaciones siempre dan resultado en los naturales y cuáles no. El neutro.
+    summary: La carta de Russell a Frege y los diez axiomas de ZFC, traducidos y con su historia.
+  - id: peano
+    title: "Peano: el número sin unidad"
+    status: planeado
+    summary: El 0 y el siguiente. Por qué empezamos en 0. Primer contacto con el cálculo lambda.
+  - id: cuatro-lentes-de-la-suma
+    title: Cuatro lentes para la suma
+    status: planeado
+    summary: La misma suma en notación polaca, Peano, von Neumann y cálculo lambda. Sumas hasta 9.
+  - id: bases-y-numeracion
+    title: Bases y sistemas de numeración
+    status: planeado
+    summary: Las ruedas que se empujan, símbolos y conceptos, base 10, 2, 20 y 60. Los amigos del 10.
+  - id: construye-tu-sistema
+    title: Construye tu propio sistema de números
+    status: planeado
+    summary: Elegir el cero, el siguiente, la base y la unidad. Por qué todos los sistemas que cumplen Peano se comportan igual.
+  - id: sumar-numeros-grandes
+    title: Sumar números grandes
+    status: planeado
+    summary: Descomponer por posiciones y reagrupar a la vista con los amigos del 10.
+  - id: propiedades-y-demostraciones
+    title: Propiedades y demostraciones
+    status: planeado
+    summary: Neutro, conmutativa, asociativa y distributiva. Qué es demostrar y la inducción.
   - id: multiplicacion-egipcia
     title: La multiplicación egipcia
     status: borrador
+  - id: multiplicar-numeros-grandes
+    title: Multiplicar números grandes
+    status: planeado
+    summary: Descomponer los dos números y multiplicar por partes. La propiedad distributiva y la celosía.
+
+  # Parte 2. Los demás números
   - id: enteros
     title: Los enteros, cuando restar ya no falla
     status: planeado
-    summary: Los negativos nacen de una necesidad. Opuestos y neutro aditivo.
+    summary: Los negativos nacen de una necesidad. La resta como suma de negativos, sin pedir prestado.
   - id: racionales
     title: Los racionales, cuando dividir ya no falla
     status: planeado
@@ -52,7 +87,7 @@ modules:
     status: planeado
     summary: La raíz de -1, de dónde sale y por qué hoy es indispensable.
 
-  # Parte 2. El lenguaje matemático
+  # Parte 3. El lenguaje matemático
   - id: leer-simbolos
     title: Leer los símbolos como frases
     status: planeado
@@ -66,7 +101,7 @@ modules:
     status: planeado
     summary: Entender una demostración traduciéndola, no memorizándola.
 
-  # Parte 3. Lo difuso
+  # Parte 4. Lo difuso
   - id: conjuntos-difusos
     title: Conjuntos difusos, pertenecer un poco
     status: planeado
@@ -76,7 +111,7 @@ modules:
     status: planeado
     summary: Y, o, no en versión difusa. Ejemplos de uso real.
 
-  # Parte 4. Vocabulario de IA
+  # Parte 5. Vocabulario de IA
   - id: ia-en-palabras-clave
     title: La IA en palabras clave
     status: planeado
