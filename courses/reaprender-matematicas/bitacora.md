@@ -49,6 +49,7 @@ No es contenido del curso: el LMS no muestra este archivo.
 | 2026-12-10 | Nuevo módulo **Multiplicar números grandes** por descomposición (la «multiplicación árabe modificada» del tutor). |
 | 2026-12-10 | Conjuntos partido en dos módulos: «el idioma» y «la grieta y las reglas». Temario actualizado en `course.yaml`. |
 | 2026-12-10 | Escrito el borrador del módulo **Repaso: árbol y notación polaca**, con la actividad nueva `operation-tree`. Pendiente de revisión del tutor. |
+| 2026-12-10 | Cambio de enfoque: **menos lectura, más ver y escuchar** (estilo Brilliant): video, animación, voz y música. Evitar que el curso sea un «libro interactivo». Prioridad ahora: el **contenido**, no el LMS. |
 | 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
 
 ## Ideas del tutor por módulo
@@ -167,6 +168,8 @@ notación polaca, luego conjuntos, luego cálculo lambda (reducción beta).
   con unidad «decena»; conecta con la idea de unidades del tutor).
 
 ## Preguntas abiertas
+
+- El tutor reporta **errores visuales** en la app web: anotarlos y corregirlos más adelante (no es prioridad ahora).
 
 - Las bases van antes del árbol, pero el repaso inicial ya presenta el árbol.
   ¿El árbol se presenta ligero en el repaso y se profundiza después de bases?
