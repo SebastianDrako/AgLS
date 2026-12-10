@@ -48,6 +48,7 @@ No es contenido del curso: el LMS no muestra este archivo.
 | 2026-12-10 | Nuevo módulo **Construye tu propio sistema de números**: elegir cero, sucesor, base y unidad. |
 | 2026-12-10 | Nuevo módulo **Multiplicar números grandes** por descomposición (la «multiplicación árabe modificada» del tutor). |
 | 2026-12-10 | Conjuntos partido en dos módulos: «el idioma» y «la grieta y las reglas». Temario actualizado en `course.yaml`. |
+| 2026-12-10 | Escrito el borrador del módulo **Repaso: árbol y notación polaca**, con la actividad nueva `operation-tree`. Pendiente de revisión del tutor. |
 | 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
 
 ## Ideas del tutor por módulo

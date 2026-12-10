@@ -21,7 +21,7 @@ modules:
     status: borrador
   - id: repaso-arbol-y-notacion
     title: "Repaso: el árbol de las operaciones y la notación polaca"
-    status: planeado
+    status: borrador
     summary: Leer una operación como un árbol y escribirla en notación polaca. Entender, no resolver.
 
   # Parte 1. Los naturales

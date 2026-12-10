@@ -106,6 +106,7 @@ no existe.
 | widget | Qué hace | params |
 |---|---|---|
 | `egyptian-multiplication` | Duplicar, arrastrar filas a una canasta y ver el producto. Narra los pasos. | `a`, `b`, `narrate` (true/false) |
+| `operation-tree` | Dibuja el árbol de una operación y la muestra en notación normal, polaca, polaca inversa y en palabras. Tocar un nodo resalta su rama; se puede resolver paso a paso | `expression`, `examples` (lista), `editable` (true/false), `evaluate` (true/false) |
 | `riemann-sum` | Rectángulos bajo una curva que se acercan a la integral | `fn` (`x^2`, `sin`, `sqrt`, `parabola`), `a`, `b`, `n`, `max`, `mode` (`left`, `mid`, `right`) |
 | `fuzzy-membership` | Pertenencia clásica frente a difusa, con operadores y/o/no | `variable`, `unit`, `min`, `max`, `x`, `sets: [{name, points: [a,b,c,d]}]` (trapecios, máx. 2) |
 

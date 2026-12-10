@@ -20,6 +20,15 @@ params:
 ```
 
 ```interactive
+widget: operation-tree
+title: El árbol de una operación
+instructions: Escribe una operación o usa los ejemplos. Toca un nodo para ver su rama en cada notación.
+params:
+  expression: (2 + 3) × 4
+  examples: ["(2 + 3) × 4", "2 + 3 × 4"]
+```
+
+```interactive
 widget: riemann-sum
 title: La integral como suma de rectángulos
 instructions: Mueve el deslizador o pulsa «Animar». Observa cómo el error se achica.

@@ -612,5 +612,7 @@
   applyPrefs();
   window.addEventListener("hashchange", route);
   if ("speechSynthesis" in window) speechSynthesis.getVoices();
-  route();
+  // Esperar a que carguen todos los scripts (en el HTML único, los widgets van después de app.js).
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", route);
+  else route();
 })();
