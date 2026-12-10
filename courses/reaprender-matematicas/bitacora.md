@@ -90,14 +90,24 @@ No es contenido del curso: el LMS no muestra este archivo.
   vacío» da 3 vacas. Elegir f y x es elegir la unidad.
 
 ### Multiplicar números grandes
-- Idea del tutor: con números grandes la egipcia se vuelve pesada; mejor
-  descomponer: 436 = 400 + 30 + 6 y 400 = 4 × 100, y componer.
-- Verificado: 5340 × 436 = (5000 + 300 + 40) × (400 + 30 + 6) = 2.328.240,
-  nueve productos de una cifra por una cifra más ceros (5000 × 400 = 20 × 100.000).
-- Se apoya en la **propiedad distributiva**; es pariente del método de la caja y
-  de la **celosía** (gelosia), que llegó a Europa por textos árabes.
-- La egipcia para 5340 × 436: 8 duplicaciones hasta 1.367.040 y 5 filas a sumar.
-  Funciona, pero los números crecen y los errores también.
+- **Método del tutor (versión corregida, 2026-12-10):** egipcia **por cifras**.
+  1. Se arma una sola vez la tabla de duplicaciones del número: ×1, ×2, ×4, ×8.
+  2. Cada cifra del otro número (0 a 9) se arma sumando filas de esa tabla
+     (5 = 4 + 1, 6 = 4 + 2, 7 = 4 + 2 + 1, 9 = 8 + 1).
+  3. Se agregan los ceros según la posición de la cifra (propiedades de los dieces).
+  4. Se suman los resultados.
+- Ejemplo del tutor: 500 × 500 → 500 × 5 con la tabla 500, 1000, 2000 →
+  2000 + 500 = 2500 → por 100 = 250.000.
+- Verificado: 5340 × 436. Tabla: 5340, 10680, 21360, 42720.
+  4 → 21360 → ×100 = 2.136.000; 3 = 2 + 1 → 16020 → ×10 = 160.200;
+  6 = 4 + 2 → 32040. Total 2.328.240.
+- Por qué funciona: base 10 (cifras y posiciones) + base 2 dentro de cada cifra
+  + propiedad distributiva. La tabla nunca pasa de ×8: se reutiliza para todas
+  las cifras, y se suma con precisión sabiendo siempre «cuánto voy».
+- Idea del agente para explorar: con negativos, 9 = 10 − 1 y 7 = 8 − 1
+  (conecta con los amigos del 10).
+- Corrige la interpretación anterior del agente (productos parciales en
+  cuadrícula), que era otro método.
 
 ### Propiedades
 - Conmutativa y demás, con su demostración.

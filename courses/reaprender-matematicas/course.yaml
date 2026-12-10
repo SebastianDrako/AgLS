@@ -67,7 +67,7 @@ modules:
   - id: multiplicar-numeros-grandes
     title: Multiplicar números grandes
     status: planeado
-    summary: Descomponer los dos números y multiplicar por partes. La propiedad distributiva y la celosía.
+    summary: La egipcia por cifras. Una tabla de duplicaciones hasta ×8, una cifra a la vez y los ceros por posición.
 
   # Parte 2. Los demás números
   - id: enteros
