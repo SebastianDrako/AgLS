@@ -50,6 +50,9 @@ No es contenido del curso: el LMS no muestra este archivo.
 | 2026-12-10 | Conjuntos partido en dos módulos: «el idioma» y «la grieta y las reglas». Temario actualizado en `course.yaml`. |
 | 2026-12-10 | Escrito el borrador del módulo **Repaso: árbol y notación polaca**, con la actividad nueva `operation-tree`. Pendiente de revisión del tutor. |
 | 2026-12-10 | Cambio de enfoque: **menos lectura, más ver y escuchar** (estilo Brilliant): video, animación, voz y música. Evitar que el curso sea un «libro interactivo». Prioridad ahora: el **contenido**, no el LMS. |
+| 2026-12-10 | Voz **sintética** para las narraciones; **música generada** con **Lyria** (Google), usando los créditos del tutor desde el navegador. |
+| 2026-12-10 | Formato de contenido: **guiones de video por escenas** (ver `docs/guiones-de-video.md`). Primera prueba: reescribir el módulo de repaso como guion. |
+| 2026-12-10 | Fin de la primera sesión (en la nube). El trabajo sigue en una instancia local de Claude Code en el computador del tutor. |
 | 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
 
 ## Ideas del tutor por módulo
