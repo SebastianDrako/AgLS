@@ -43,6 +43,7 @@ No es contenido del curso: el LMS no muestra este archivo.
 | 2026-12-10 | El **cálculo lambda** se introduce junto con los axiomas de Peano. |
 | 2026-12-10 | En el primer módulo de naturales las sumas **no pasan de 9**: todo cabe en una sola «rueda»; el 10 se reserva para el módulo de bases. |
 | 2026-12-10 | La **resta** no se enseña con «pedir prestado»: se presenta con los enteros, como suma de negativos. |
+| 2026-12-10 | Cada operación se muestra en tres lentes, en este orden: **notación polaca → Peano → cálculo lambda**. Los conjuntos se usan para introducir el número y la unidad (animalitos), no como lente fija (pendiente de confirmar). |
 | 2026-12-10 | Se usa **base 10** en el curso, explicando que es un constructo (dedos de las manos). |
 
 ## Ideas del tutor por módulo
