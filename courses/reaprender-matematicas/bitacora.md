@@ -140,6 +140,13 @@ notación polaca, luego conjuntos, luego cálculo lambda (reducción beta).
 - ¿Dónde va la «versión modificada de la multiplicación árabe» que mencionó el
   tutor? Falta que la explique.
 
+- Propuesta del agente (por confirmar): un módulo de **teoría de conjuntos mínima**
+  entre «Contar con animalitos» y «Peano»: elemento y pertenencia, llaves y
+  orden/repetición, vacío, conjunto que contiene conjuntos ({∅} ≠ ∅), subconjunto,
+  unión, intersección, disjuntos, cardinal y correspondencia uno a uno. Fuera:
+  axiomas ZFC (solo mención), infinitos. Paradoja de Russell solo como historia.
+  Bonus: prepara los conjuntos difusos (pertenencia 0/1 → entre 0 y 1).
+
 ## Ideas para otros cursos
 
 - Verificación matemática con **Lean**, paso a paso.
